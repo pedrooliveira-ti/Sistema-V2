@@ -1,0 +1,50 @@
+# Passo a Passo para Deploy Profissional (Serviços Pagos)
+
+## 1. Backend (Node.js/Express)
+### Opção: VPS (ex: Umbler, DigitalOcean, Hostinger)
+1. Contrate uma VPS (R$ 20 a R$ 60/mês)
+2. Acesse a VPS via SSH
+3. Instale Node.js, npm e SQLite
+4. Faça upload do seu projeto (via Git, FTP ou SCP)
+5. Configure variáveis de ambiente (credenciais, usuário/senha, etc)
+6. Execute o backend com `node index.js` ou use um gerenciador como PM2
+7. Libere a porta 4000 no firewall da VPS
+8. O backend estará acessível pelo IP público da VPS (ex: http://123.123.123.123:4000)
+
+### Opção: Render, Railway, Heroku (planos pagos)
+1. Crie conta e escolha plano pago (a partir de US$5/mês)
+2. Conecte seu repositório GitHub
+3. Configure variáveis de ambiente (credenciais, usuário/senha, etc)
+4. Siga o assistente para deploy
+5. O serviço fornecerá uma URL pública para sua API (ex: https://minhaapi.onrender.com)
+
+## 2. Frontend (React)
+### Opção: Vercel ou Netlify (planos pagos)
+1. Crie conta e escolha plano pago (a partir de R$ 20/mês)
+2. Conecte seu repositório GitHub
+3. Configure a URL do backend nas chamadas da API (ex: https://minhaapi.onrender.com)
+4. Siga o assistente para deploy
+5. O serviço fornecerá uma URL pública para seu site (ex: https://meusite.vercel.app)
+
+## 3. Domínio Próprio
+1. Compre um domínio em https://registro.br, https://www.hostgator.com.br/dominios ou https://www.godaddy.com
+   - Valor: R$ 40-60/ano
+2. No painel do provedor do domínio, aponte o DNS para o serviço de hospedagem do frontend (Vercel, Netlify, etc)
+3. No painel do frontend, adicione o domínio personalizado (ex: www.sistemaamorim.com.br)
+4. Para o backend, se quiser, pode usar subdomínio (ex: api.sistemaamorim.com.br)
+
+## 4. Google Drive
+- O backend continuará usando a mesma conta Google Drive para armazenar fotos.
+- Se precisar de mais espaço, contrate Google One (a partir de R$ 6,99/mês).
+
+## 5. Dicas Finais
+- Sempre use variáveis de ambiente para dados sensíveis (nunca suba senhas/credenciais no GitHub)
+- Faça backup regular do banco de dados (estoque.db)
+- Teste tudo em ambiente de produção antes de liberar para clientes
+- Ative SSL (https) para mais segurança (os provedores já oferecem isso por padrão)
+
+## 6. Custos Estimados (Jul/2025)
+- Frontend: R$ 0 a R$ 20/mês
+- Backend: R$ 25 a R$ 60/mês
+- Domínio: R$ 40-60/ano
+- Google Drive: Grátis até 15GB, depois a partir de R$ 6,99/mês

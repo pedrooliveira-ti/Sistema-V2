@@ -1,0 +1,61 @@
+# Recomendações para Deploy Separado (Frontend e Backend)
+
+## 1. Conceito
+- Frontend (React): hospedado em um serviço (ex: Vercel, Netlify, Firebase Hosting)
+- Backend (Node.js/Express): hospedado em outro serviço (ex: Heroku, Render, AWS, Azure, VPS)
+- O frontend faz requisições HTTP para o backend usando o endereço público do backend
+
+## 2. Provedores e Valores (Jul/2025)
+
+### Frontend (React)
+- Vercel: https://vercel.com (Grátis para projetos pequenos)
+- Netlify: https://netlify.com (Grátis para projetos pequenos)
+- Firebase Hosting: https://firebase.google.com/products/hosting (Grátis até certo limite)
+
+### Backend (Node.js/Express)
+- Render: https://render.com (Plano gratuito com limitações, pago a partir de US$7/mês)
+- Railway: https://railway.app (Plano gratuito com limitações, pago a partir de US$5/mês)
+- Heroku: https://heroku.com (Grátis com limitações, pago a partir de US$5/mês)
+- VPS (Umbler, DigitalOcean, Hostinger, etc): R$ 20 a R$ 60/mês
+- AWS/Azure/Google Cloud: planos gratuitos e pagos conforme uso
+
+### Domínio
+- Registro.br, GoDaddy, HostGator, etc: R$ 40-60/ano (opcional, mas recomendado)
+
+### Google Drive
+- Grátis até 15GB, depois paga-se pelo espaço extra (a partir de R$ 6,99/mês)
+
+## 3. Passo a Passo Resumido
+
+### Deploy do Backend (Node.js)
+1. Crie conta em Render, Railway ou Heroku
+2. Suba o código do backend para um repositório GitHub
+3. No painel do provedor, conecte ao repositório e siga o assistente para deploy
+4. Configure variáveis de ambiente (credenciais, usuário/senha, etc)
+5. O provedor fornecerá uma URL pública para sua API
+
+### Deploy do Frontend (React)
+1. Crie conta em Vercel ou Netlify
+2. Suba o código do frontend para um repositório GitHub
+3. No painel do provedor, conecte ao repositório e siga o assistente para deploy
+4. Configure a URL do backend nas chamadas da API (ex: https://minhaapi.onrender.com)
+5. O provedor fornecerá uma URL pública para seu site
+
+### Dicas
+- Sempre use variáveis de ambiente para dados sensíveis
+- Teste tudo em ambiente de produção antes de liberar para uso real
+- Mantenha backup regular do banco de dados
+
+## 4. Tutoriais Úteis
+- Deploy React na Vercel: https://vercel.com/docs/deploy-projects
+- Deploy Node.js no Render: https://render.com/docs/deploy-node-express-app
+- Deploy Node.js no Railway: https://docs.railway.app/guides/deploy/node
+- Deploy React no Netlify: https://docs.netlify.com/configure-builds/get-started/
+- Como comprar domínio: https://registro.br ou https://www.hostgator.com.br/dominios
+
+## 5. Custos Estimados (Jul/2025)
+- Frontend: Grátis (Vercel/Netlify) ou até R$ 20/mês para planos pagos
+- Backend: Grátis (Render/Railway/Heroku) ou a partir de R$ 25/mês para planos pagos
+- Domínio: R$ 40-60/ano
+- Google Drive: Grátis até 15GB, depois a partir de R$ 6,99/mês
+

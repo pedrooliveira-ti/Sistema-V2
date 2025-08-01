@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "Init backend Node.js",
+			"command": "npm init -y && npm install express sqlite3 multer googleapis nodemailer xlsx cors",
+			"args": [],
+			"group": "build",
+			"problemMatcher": [],
+			"isBackground": false
+		}
+	]
+}
